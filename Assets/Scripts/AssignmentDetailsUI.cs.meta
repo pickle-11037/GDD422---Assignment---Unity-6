@@ -1,2 +1,17 @@
 fileFormatVersion: 2
 guid: 4bf8748344d02874686697475a1072bb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - details: {fileID: 11400000, guid: 2fd5b1e2ba4c90f46a693c25165c7bb3, type: 2}
+  - studentNameText: {instanceID: 0}
+  - assignmentNameText: {instanceID: 0}
+  - mechanic1Text: {instanceID: 0}
+  - mechanic2Text: {instanceID: 0}
+  - mechanic3Text: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

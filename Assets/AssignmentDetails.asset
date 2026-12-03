@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f89b4880237f2414e8bb9da2b8fd4d70, type: 3}
   m_Name: AssignmentDetails
   m_EditorClassIdentifier: 
-  studentName: Name
-  assignmentName: MODULE CODE | Module Title
-  mechanic1: "\u2022 Mechanic 1"
-  mechanic2: "\u2022 Mechanic 2"
-  mechanic3: "\u2022 Mechanic 3"
+  studentName: Bethany Watts
+  assignmentName: GDD422 | Prototypes & Programming Principles
+  mechanic1: "\u2022 Recreated Environment Visuals"
+  mechanic2: "\u2022 Puzzle Door & Switch"
+  mechanic3: "\u2022 Projectile Shooter"
