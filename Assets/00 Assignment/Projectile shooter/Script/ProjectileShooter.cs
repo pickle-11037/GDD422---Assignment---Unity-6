@@ -13,6 +13,7 @@ public class ProjectileShooter : MonoBehaviour
 
     private void OnCollisionEnter2D()
     {
+        
         //removes the projectile when it collides with something
         Destroy(gameObject);
     }
