@@ -8709,6 +8709,37 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 2758764307847310231, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
   m_PrefabInstance: {fileID: 6424521106686686577}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1784507165
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1784507166}
+  m_Layer: 8
+  m_Name: projectileSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1784507166
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784507165}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.006, y: -0.205, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1362589307}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1857696153 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2960180810196384357, guid: 50ba7a5ccd9340d4c896d9ef3b44be33, type: 3}
@@ -9976,8 +10007,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   shootAction: {fileID: 8338197801386447273, guid: f51db3c8970634f4e810267ca2eabcf7, type: 3}
-  Projectile: {fileID: 7890918960525340822, guid: 523192f179d69a144a6228e1aa1b99c6, type: 3}
-  speed: 5
+  projectilePrefab: {fileID: 1591179284240858070, guid: 523192f179d69a144a6228e1aa1b99c6, type: 3}
+  projectileSpawnPoint: {fileID: 1784507166}
 --- !u!1001 &2614082555874219290
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10237,7 +10268,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7398896096317226453, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1784507166}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2758764307847310231, guid: 74fe25fd96310e043832e29b0791497a, type: 3}
       insertIndex: -1

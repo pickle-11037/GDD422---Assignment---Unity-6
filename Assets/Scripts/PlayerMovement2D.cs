@@ -53,7 +53,7 @@ public class PlayerMovement2D : MonoBehaviour
     private bool crouching;
     private float currentSpeed;
 
-    public int FacingDirection { get; private set; } = 1;
+    public static int FacingDirection { get; private set; } = 1;
 
     private void Awake()
     {

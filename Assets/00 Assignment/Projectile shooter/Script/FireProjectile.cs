@@ -8,29 +8,51 @@ public class FireProjectile : MonoBehaviour
 {
     //VARIABLES AND REFERENCES --------------------
 
-    //reference the shoot action
+    //provides access to shoot action, projecile prefab, and the pos where they will spawn
     [SerializeField] private InputActionReference shootAction;
+    [SerializeField] private GameObject projectilePrefab;
+    [SerializeField] private Transform projectileSpawnPoint;
 
-    //assigning rigidbody objects for projectile
-    public Rigidbody2D Projectile;
-
-    //speed the projectile moves
-    public float speed = 5f;
-
+    [SerializeField] private float shootForce = 9f; //strength
+    //[SerializeField] private float shootAngle = 40f; //steepness of travel
 
     //FUNCTIONS -------------------------------
 
+    //LOCATE WHAT THESE ACTUALLY MEAN PLS
 
-    // Update is called once per frame
-    void Update()
+    private void OnEnable()
     {
-        //checking for shoot input during frame
-        if (shootAction != null)
+        shootAction.action.Enable();
+        shootAction.action.performed += OnProjectile;
+    }
+
+    private void OnDisable()
+    {
+        shootAction.action.performed -= OnProjectile;
+        shootAction.action.Disable();
+    }
+
+    //when the shoot button is pressed, it calls the function to shoot the projectile
+    private void OnProjectile(InputAction.CallbackContext context)
+    {
+        ShootProjectile();
+    }
+
+    private void ShootProjectile()
+    {
+        //calculates the direction of the throw w/ horizontal and vertical component (vertical being 0 as it shouldnt change)
+        Vector2 direction = new Vector2(PlayerMovement2D.FacingDirection * shootForce, 0);
+
+        //creates a new instance of the projectile w/o additional rotation
+        GameObject instance = Instantiate(projectilePrefab, projectileSpawnPoint.position, Quaternion.identity);
+
+        //getting projectileShooter script from prviously made instance
+        ProjectileShooter projectile = instance.GetComponent<ProjectileShooter>();
+
+        //launches projectile
+        if (projectile != null)
         {
-            //instantinates the prokectile and player pos
-            Rigidbody2D player = Instantiate(Projectile, transform.position, transform.rotation);
-            //sets the velocity of the projectile
-            player.linearVelocity = transform.forward * speed;
+            projectile.Launch(direction);
         }
     }
 }
