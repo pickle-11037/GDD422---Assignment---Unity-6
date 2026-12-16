@@ -5,16 +5,14 @@ using UnityEngine;
 
 public class ProjectileShooter : MonoBehaviour
 {
-    //REFERENCES AND VARIABLES --------------
+    //REFERENCES AND VARIABLES ------------------------------------
 
     //reference to rigidbody
     private Rigidbody2D rb;
 
-    //FUNCTIONS -------------------------------
+    //FUNCTIONS -----------------------------------------------------
     private void Start()
     {
-        
-
         //removes projectile instance after 10 seconds
         Destroy(gameObject, 10);
     }
